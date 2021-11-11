@@ -1,0 +1,19 @@
+#主页说明
+#图片，使用课程封面模板制作，在研发说明中。
+
+
+$schema: Slideshow
+
+幻灯片:
+  标题: 课程导入
+  
+  背景颜色: 白 
+
+  内容:
+  
+    
+    
+      -   图片: https://static.cleword.cn/uploads/162cc699/6bzN53lwYUIH7TVtKbiOP.webp.png
+        
+
+      - 跳转: 0.故事背景
