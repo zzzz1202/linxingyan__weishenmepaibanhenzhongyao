@@ -7,9 +7,10 @@ $schema: Slideshow
 
 幻灯片:
   标题: 知识回顾
+  背景颜色: 白
   
   脚标: true
 
   内容:
     
-    - 图片: https://static.cleword.cn/uploads/162cc699/Mb0jy9HTltDXArHo5RN_O.webp.png
+    - 图片: https://static.cleword.cn/uploads/162cc699/scadUy3dL2bWrzQ4u--tJ.webp.png
