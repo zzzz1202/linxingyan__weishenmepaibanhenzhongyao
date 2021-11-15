@@ -185,16 +185,14 @@ $schema: Dialog
         地址: https://static.cleword.cn/uploads/162cc699/7dT9sOtne8-OB07nd6lID.webp.png
     
     - 发言:
+          谁: 林丽
+          说:
+          - 优化利润的关键，具体怎么说呢？
+   
+    - 发言:
         谁: 李泉老师
         说:
           - 每一步拆解下来就是：
-    - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/kAwlerk2PWw2Y5Nl4xnkL.webp.png      
-    - 引用:
-        文本: 赵姐呀，马上到午饭时间了，前台卫生现在还不合格呀。前台是咱们店的门面，客人马上要到了，辛苦你现在收拾一下。     
-    
-    
-    
     
     - 发言:
         谁: 李泉老师
