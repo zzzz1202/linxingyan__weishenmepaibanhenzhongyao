@@ -265,7 +265,12 @@ $schema: Dialog
         谁: 大乾
         说:
         - 嗯嗯，看来以前我对排班还是不够重视呀！没能认识到排班能带来这么多好处。
-       
+
+#2.4-03 
+    - 图片:
+        地址: https://static.cleword.cn/uploads/34a98236/SxNavTX0JcjIVEk4uujqi.webp.png
+
+
     - 发言:
         谁: 李泉老师
         说:      
