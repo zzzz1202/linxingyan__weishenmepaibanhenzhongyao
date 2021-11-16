@@ -180,7 +180,7 @@ $schema: Dialog
     - 发言:
         谁: 李泉老师
         说:
-          - 我们都知道，现在人工成本是越来越高了对吧，如果你排班排的好，你可以降低人工成本，提高人员效率，节省工作时长，员工开心了，离职率就会下降。
+          - 现在人工成本越来越高了对吧，如果你排班排的好，你可以降低人工成本，提高人员效率，节省工作时长，员工开心了，离职率就会下降。
           - 引用某位名人说过的话，员工离职，无非就是“公司给的钱少，或者心里憋屈”。
     
     - 发言:
@@ -256,8 +256,7 @@ $schema: Dialog
 
 #2.4-04 
     - 图片:
-        地址: https://static.cleword.cn/uploads/34a98236/SxNavTX0JcjIVEk4uujqi.webp.png
-
+        地址: https://static.cleword.cn/uploads/34a98236/Wr1g3u_3aDHN4XAOCslqS.webp.png
 
     - 发言:
         谁: 李泉老师
