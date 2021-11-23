@@ -6,18 +6,87 @@
 $schema: Slideshow
 
 幻灯片:
-  标题: 知识回顾
-  背景颜色: 白
+  标题: 课程结构概览
   
+  背景颜色: 白
+ 
   脚标: true
 
   内容:
+    - 故事:
+      - 布局:
+            可视宽度: 小
+      - 文本:
+          内容: 金牌店长思维第一步概览
+          尺寸: 7 # 范围1~7
+          字宽: 7 # 范围1~7
+          对齐: 居中 # 居左 居中 居右
+      
+
+      - 换行:
+      - 换行:      
+      - 文本:
+          内容: 
+            
+            
+            1、什么是数字化
+              
+              
+              数字化是通过虚拟现实拓展了时间和空间，产生了新的商业规则。
+            
+            
+
+            2、传统店长面临的挑战
+              
+                    
+              - 服务空间变化：前厅扩展为线下+线上
+
+              - 影响范围变化：门店服务范围约1.5公里；外卖范围约3公里；口碑影响范围约30公里
+          
+          
+            3、数字化店长需具备的能力
+              
+              - 传统门店运营能力
+
+              - 外卖运营能力
+
+              - 互联网营销能力
+
+       
+      
+            4、数字化店长的新思维
+
+              
+              店长作为基层门店中的管理层，是品牌与顾客之间的纽带。
+      
+          尺寸: 5 # 范围1~7
+          字宽: 7 # 范围1~7
+          对齐: 居中 # 居左 居中 居右
     
-    - 图片: https://static.cleword.cn/uploads/34a98236/mC6RMXVeYXJH_R7H0SXPP.webp.png
-
-    - 图片: https://static.cleword.cn/uploads/34a98236/mTADEfxUqqGo79WLE6Q_L.webp.png
-
-    - 图片: https://static.cleword.cn/uploads/34a98236/A_uBOxJV4eojY-9FNL4rq.webp.png
-
-
+    
+  
+    - 故事:
+      - 布局:
+            可视宽度: 小
+      - 图片:
+          路径: https://static.cleword.cn/uploads/34a98236/mC6RMXVeYXJH_R7H0SXPP.webp.png
+          对齐: 居中
+          尺寸: 7
+    - 故事:
+      - 布局:
+            可视宽度: 小
+      - 图片:
+          路径: https://static.cleword.cn/uploads/34a98236/mTADEfxUqqGo79WLE6Q_L.webp.png
+          对齐: 居中
+          尺寸: 7
+    
+    - 故事:
+      - 布局:
+            可视宽度: 小
+      - 图片:
+          路径: https://static.cleword.cn/uploads/34a98236/A_uBOxJV4eojY-9FNL4rq.webp.png
+          对齐: 居中
+          尺寸: 7  
+    
+   
 
