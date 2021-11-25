@@ -243,7 +243,7 @@ $schema: Dialog
   
 #2.4-04 
     - 图片:
-        地址: https://static.cleword.cn/uploads/34a98236/Wr1g3u_3aDHN4XAOCslqS.webp.png
+        地址: https://static.cleword.cn/uploads/34a98236/fO8eIUGKb4NFp_gH6KjEW.webp.jpg
    
     - 发言:
         谁: 大乾
@@ -311,7 +311,6 @@ $schema: Dialog
         必读: 是
    
    
-   
     - 单选:
         选项:
           - 好啦，下一个知识点走起！🤟
@@ -376,7 +375,7 @@ $schema: Dialog
 
    #2.4-05 
     - 图片:
-        地址: https://static.cleword.cn/uploads/34a98236/DmiO6HsMed55oIdcsryIf.webp.png
+        地址: https://static.cleword.cn/uploads/34a98236/X-PhVeFDo4MOVbLlbVX4c.webp.jpg
 
     - 发言:
           谁: 林丽
@@ -642,8 +641,7 @@ $schema: Dialog
 
    #2.4-06 
     - 图片:
-        地址: https://static.cleword.cn/uploads/34a98236/rNstXcctz2epylWU5SGpT.webp.png
-
+        地址: https://static.cleword.cn/uploads/34a98236/BuNTKMBG2Ob7SqSU7Zbea.webp.jpg
     - 发言:
           谁: 李泉老师
           说:
