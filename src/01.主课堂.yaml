@@ -159,10 +159,11 @@ $schema: Dialog
               说:
                 - 不错，答对了。给你点个大大的赞！👍
     
+    
     - 发言:
-          谁: 林丽
-          说:
-          - 老师，你能跟我们说说合理排班有什么好处吗？ 
+              谁: 李泉老师
+              说:
+                - 合理排班有什么好处如下：
  #2.4-01
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/RUQ7JWHI00QGVi7pvr5Ka.webp.png
